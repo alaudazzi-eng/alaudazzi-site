@@ -1,0 +1,60 @@
+Company marks identify the organizations associated with the documented work. All marks remain the property of their respective owners.
+
+elastic.svg
+https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt280217a63b82a734/6202d3378b1f312528798412/elastic-logo.svg
+Original full-color Elastic logo, referenced by the official elastic/built-docs template. Unchanged file.
+
+google.svg
+https://about.google/brand-resource-center/
+Original full-color Google wordmark SVG extracted from the official brand-resource masthead. Paths and colors unchanged.
+
+ibm.svg
+https://www.ibm.com/design/language/a41bb6fc86bf12f915d28f4c34f33d74/8bar.svg
+Original positive eight-bar logo paths extracted from the official IBM Design Language construction diagram. Guide grid and labels excluded, canvas cropped to artwork. Original black paths unchanged.
+
+alstom.svg
+https://www.alstom.com/themes/custom/alstom/dist/assets/svg/icon-sprite.svg#logo
+Original logo symbol extracted from the official Alstom website SVG sprite. Paths and colors unchanged; symbol packaged as standalone SVG.
+
+ge.png
+https://www.ge.com/themes/custom/ge_com_unified/assets/icons/android-chrome-192x192.png?v=zX70X9A8R5
+Official 192px General Electric blue monogram downloaded without visual changes from ge.com. Correct legacy General Electric mark for historical work.
+
+
+github-invertocat-white.svg
+https://brand.github.com/foundations/logo
+Official white Invertocat from GitHub_Logos.zip. Unchanged file.
+
+linkedin-in-white.png
+https://brand.linkedin.com/downloads
+Official white [in] logo from in-logo.zip. Unchanged file.
+
+zkb.svg
+https://www.zkb.ch/en/home/media.html
+Official masthead wordmark SVG. Paths unchanged.
+
+sequans.svg
+https://sequans.com/newsroom/media-kit/
+Official blue SVG from Logos_Sequans.zip. Unchanged file.
+
+ilog.jpg
+https://public.dhe.ibm.com/software/websphere/ilog/transferofbusiness/docs/ILOG_ToB_AP_Customer_Letter_ENGLISH_ASEAN_INDIA.pdf
+Original embedded ILOG logo from the June 2009 transfer-of-business letter. Extracted JPEG without altering the artwork.
+
+gmail.svg
+https://workspace.google.com/products/gmail/
+https://storage.googleapis.com/gweb-workspace-assets/uploads/7uffzv9dk4sn-2Z6U76m8Jyp5R8zasALBYo-f424d5e7938a254785029e8369249702-gmail_2026-192px.optimized.svg
+Official Gmail product icon. Unchanged file.
+
+calendly.svg
+https://calendly.com/newsroom
+https://cdn.calendlycms.com/calendly-icon.svg
+Calendly newsroom icon. Unchanged file.
+
+linkedin-in-blue.png
+https://brand.linkedin.com/downloads
+Official blue [in] logo from in-logo.zip. Unchanged file.
+
+github-invertocat-black.svg
+https://brand.github.com/foundations/logo
+Official black Invertocat from GitHub_Logos.zip. Unchanged file.
