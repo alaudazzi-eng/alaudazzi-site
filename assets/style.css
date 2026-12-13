@@ -202,8 +202,8 @@
 .work-timeline{border-top:1px solid var(--line);padding-block:clamp(32px,5vw,64px) clamp(48px,7vw,96px)}
 .timeline-header{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:24px}
 .timeline-page{border-top:0;padding-top:80px}
-.timeline-page .timeline-header{align-items:flex-end;margin-bottom:40px;max-width:640px;margin-inline:auto}
-.timeline-page .timeline-list{padding-right:var(--date-space);max-width:calc(640px + 2 * var(--date-space));margin-inline:auto}
+.timeline-page .timeline-header{align-items:flex-end;margin-bottom:40px;max-width:520px;margin-inline:auto}
+.timeline-page .timeline-list{padding-right:var(--date-space);max-width:calc(520px + 2 * var(--date-space));margin-inline:auto}
 @media(max-width:600px){.timeline-page{padding-top:45px}.timeline-page h1{font-size:54px}.timeline-page .timeline-header{margin-bottom:28px}}
 .timeline-expand{min-height:44px;padding:4px 0;border:0;background:none;color:var(--wine);font-size:.875rem;font-weight:500;text-decoration:underline;text-underline-offset:4px}
 .timeline-expand:hover{text-decoration-thickness:2px}
