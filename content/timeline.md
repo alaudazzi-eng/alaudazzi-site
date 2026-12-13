@@ -2,32 +2,32 @@
 
 ## Elastic
 
-Built the Elastic Cloud on Kubernetes documentation set and wrote docs-as-code for Elastic Cloud, Observability, Integrations, and Kibana.
+Delivered the full Elastic Cloud on Kubernetes (ECK) doc set from scratch. Restructured the Kibana Lens docs around user goals, ran UX sessions for the Elastic Cloud UI, and mentored other writers. Adopted AI to automate doc quality checks with Claude, Cursor and GitHub Copilot in CI/CD.
 
 ## Zürcher Kantonalbank
 
-Built a Salesforce knowledge base for the engineers and business analysts who supported Asset Management.
+Built the Asset Management knowledge base and wiki in Salesforce from scratch for engineers and analysts in a regulated banking environment.
 
 ## Google
 
-Structured internal knowledge for Geo site reliability engineers, ran usability studies, and taught engineering teams how to maintain their documentation.
+As the first technical writer in Google Zurich, defined the SRE knowledge-base strategy for the Geo division and trained engineers to write and maintain their own docs.
 
 ## General Electric
 
-Led the rollout and adoption of an augmented reality documentation workflow for Digital Plants.
+Led the adoption of an Augmented Reality documentation workflow for Digital Plants, replacing text-heavy manuals with visual, interactive content.
 
 ## Alstom Power
 
-Deployed an XML-based content management system and introduced reusable documentation workflows for Gas Power Systems.
+Deployed an XML-based CMS with a modular, reusable content model and moved the Gas Power Systems writing team onto it.
 
 ## Sequans
 
-Rebuilt the documentation environment with DITA Open Toolkit for 4G WiMAX and LTE products during a nine-month contract.
+Rebuilt the 4G WiMAX/LTE documentation toolchain from scratch on DITA Open Toolkit during a 9-month contract.
 
 ## IBM
 
-Wrote DITA-based developer documentation and improved how readers navigated and found content in the IBM Knowledge Center.
+Wrote DITA developer docs for IBM Cloud software and made content easier to find in IBM Knowledge Center by reworking its taxonomy.
 
 ## ILOG
 
-Created API documentation, tutorials, and training material for Java, .NET, and C# products on UNIX and Windows.
+Delivered API references, tutorials and training for Java, .NET and C# enterprise products on UNIX and Windows.

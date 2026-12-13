@@ -211,8 +211,7 @@ def timeline_entry(company, dates, logo, description, sample, expanded=False):
  return f'''<li class="timeline-entry">
    <details{open_attribute}>
      <summary class="timeline-summary">
-       <span class="timeline-logo"><img src="/assets/logos/{logo}" alt="" width="112" height="36" decoding="async"></span>
-       <span class="timeline-company">{e(company)}</span>
+       <span class="timeline-logo"><img src="/assets/logos/{logo}" alt="{e(company)}" width="112" height="36" decoding="async"></span>
        <span class="timeline-dates">{e(dates)}</span>
        <span class="timeline-toggle" aria-hidden="true"></span>
      </summary>
