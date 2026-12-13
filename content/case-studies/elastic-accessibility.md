@@ -31,3 +31,5 @@ I advocated for the work and involved other documentation teams in the effort.
 The project produced accessible content guidelines for authors and reviewers, along with a remediation plan for assessing Cloud documentation.
 
 ## Evidence note
+
+The guidelines and remediation plan were internal deliverables.

@@ -47,15 +47,15 @@ projects = [{'slug': 'google-geoga',
   'quote': 'With the new look and structure, the website is more user friendly and provides a better '
            'user experience for new clients who start using Oolong services for the first time.',
   'attribution': 'Software Engineer, User Location',
-  'links': [('Before-and-after overview · corrected PDF', '/assets/samples/oolong-before-after.pdf')],
+  'links': [('Before-and-after navigation (PDF)', '/assets/samples/oolong-before-after.pdf')],
   'kind': 'architecture'},
  {'slug': 'google-usability',
   'company': 'Google',
   'category': 'UX research',
   'role': 'Research planning, participant coordination, usability sessions, synthesis',
   'audience': 'Geo client teams',
-  'links': [('Research plan · corrected PDF', '/assets/samples/geoga-research-plan.pdf'),
-            ('Research report · corrected PDF', '/assets/samples/geoga-usability-report.pdf')],
+  'links': [('Usability research plan (PDF)', '/assets/samples/geoga-research-plan.pdf'),
+            ('Usability findings (PDF)', '/assets/samples/geoga-usability-report.pdf')],
   'kind': 'research'},
  {'slug': 'elastic-accessibility',
   'company': 'Elastic',
@@ -181,9 +181,8 @@ def case_card(project):
 
 def writing_block(label, samples):
  links=[]
- for title,company,url in samples:
+ for title,source,url in samples:
   link_title=f'{title} (PDF)' if url.endswith('.pdf') else title
-  source='Google Drive' if url.startswith('https://drive.google.com/') else company
   links.append(f'<li><a href="{e(url,quote=True)}"><span class="writing-link-title">{e(link_title)}</span> <span class="writing-source">{e(source)}</span></a></li>')
  return f'<div class="writing-block"><h3>{e(label)}</h3><ul>{"".join(links)}</ul></div>'
 
@@ -272,8 +271,8 @@ for topic,copy in writing_copy.items():
   match=re.fullmatch(r'- \[([^\]]+)\]\((https://[^)\s]+|/(?!/)[^)\s]+)\) — (.+)',line)
   if not match:
    raise ValueError(f'Invalid writing sample under {topic}: {line}')
-  title,url,company=match.groups()
-  samples.append((title,company,url))
+  title,url,source=match.groups()
+  samples.append((title,source,url))
  writing_blocks.append(writing_block(topic,samples))
 work=f'''<section class="page-intro wrap work-intro">
   <div>
@@ -293,7 +292,7 @@ work=f'''<section class="page-intro wrap work-intro">
   <section class="work-group" id="writing" aria-labelledby="writing-title" tabindex="-1">
     <h2 id="writing-title">Writing samples</h2>
     <div class="writing-grid">{"".join(writing_blocks)}</div>
-    <p class="small-note writing-note">Published documentation is collaborative and can change over time. Some Google Drive samples may require permission.</p>
+    <p class="small-note writing-note">Published documentation is collaborative and can change over time. The historical Google samples include internal links.</p>
   </section>
 </div>'''
 page(

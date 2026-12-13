@@ -28,6 +28,8 @@ I brought the API option combinations together in one table to help clients iden
 
 ## Outcome
 
-New clients found the site easier to navigate, and the team reported fewer support requests after the redesign.
+The redesigned landing page gives new clients a dedicated starting point, with separate paths for common tasks, advanced topics, and support.
 
 ## Evidence note
+
+The PDF compares the landing page and navigation before and after the redesign.

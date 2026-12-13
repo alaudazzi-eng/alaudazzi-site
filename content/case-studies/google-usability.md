@@ -6,7 +6,7 @@ A usability study of GeoGA’s documentation and user journeys.
 
 ## Overview
 
-A usability study with internal Google users to assess how the GeoGA documentation supported metrics development and independent analysis.
+A usability study with six internal Google users to assess how the GeoGA documentation supported metrics development and independent analysis.
 
 ## Challenge
 
@@ -28,6 +28,6 @@ I consolidated the findings and translated them into issues and requests the tea
 
 ## Outcome
 
-The study produced a research report and specific requests to improve the documentation. The technical writing lead noted that the study’s principles were useful for other Geo projects.
+The report identified problems with findability, terminology, and long pages. It recommended shorter, more modular pages, clearer language, and more examples.
 
 ## Evidence note

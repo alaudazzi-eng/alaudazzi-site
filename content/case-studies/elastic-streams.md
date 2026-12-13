@@ -20,7 +20,7 @@ I reorganized the full Streams documentation, moving from a product-centric appr
 
 ## Outcome
 
-The restructured content is available in Elastic’s published Observability documentation.
+The published Streams overview guides readers through tasks such as organizing incoming logs, extracting structured fields, and managing retention.
 
 ## Evidence note
 

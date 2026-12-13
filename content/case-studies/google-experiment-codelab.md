@@ -1,4 +1,4 @@
-# A first experiment, step by step
+# Building a GeoGA experiment codelab
 
 ## Card summary
 
@@ -28,8 +28,8 @@ I tested the material with GeoGA team members before publishing the final draft.
 
 ## Outcome
 
-In the 2018 GeoGA University classes, 7 of 8 participants submitted their first experiment after completing the codelab.
+Seven of eight participants in a 2018 GeoGA University cohort submitted their first experiment after completing the codelab.
 
 ## Evidence note
 
-This result comes from a small class at GeoGA University in 2018.
+The codelab was published on Google’s internal GeoGA site.
