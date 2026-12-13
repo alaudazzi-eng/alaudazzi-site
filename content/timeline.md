@@ -2,32 +2,32 @@
 
 ## Elastic
 
-Delivered the full Elastic Cloud on Kubernetes (ECK) doc set from scratch. Restructured the Kibana Lens docs around user goals, ran UX sessions for the Elastic Cloud UI, and mentored other writers. Adopted AI to automate doc quality checks with Claude, Cursor and GitHub Copilot in CI/CD.
+Delivered the complete documentation set for Elastic Cloud on Kubernetes (ECK) from scratch. Restructured the Kibana Lens documentation around user goals, ran UX sessions for the Elastic Cloud interface, and mentored other writers. Adopted Claude, Cursor, and GitHub Copilot to automate documentation quality checks in CI/CD.
 
 ## Zürcher Kantonalbank
 
-Built the Asset Management knowledge base and wiki in Salesforce from scratch for engineers and analysts in a regulated banking environment.
+Built the Asset Management knowledge base and wiki from scratch in Salesforce for engineers and analysts in a regulated banking environment.
 
 ## Google
 
-As the first technical writer in Google Zurich, defined the SRE knowledge-base strategy for the Geo division and trained engineers to write and maintain their own docs.
+As the first technical writer at Google’s Zurich office, defined the Geo division’s knowledge base strategy for site reliability engineering (SRE) and trained engineers to write and maintain their own documentation.
 
 ## General Electric
 
-Led the adoption of an Augmented Reality documentation workflow for Digital Plants, replacing text-heavy manuals with visual, interactive content.
+Led the adoption of an augmented reality workflow for Digital Plants documentation, replacing text-heavy manuals with visual, interactive content.
 
 ## Alstom Power
 
-Deployed an XML-based CMS with a modular, reusable content model and moved the Gas Power Systems writing team onto it.
+Deployed an XML-based content management system with a modular, reusable content model and migrated the Gas Power Systems writing team to the new system.
 
 ## Sequans
 
-Rebuilt the 4G WiMAX/LTE documentation toolchain from scratch on DITA Open Toolkit during a 9-month contract.
+Rebuilt the documentation toolchain for 4G WiMAX and LTE from scratch using the DITA Open Toolkit during a nine-month contract.
 
 ## IBM
 
-Wrote DITA developer docs for IBM Cloud software and made content easier to find in IBM Knowledge Center by reworking its taxonomy.
+Wrote DITA-based developer documentation for IBM Cloud software and revised the IBM Knowledge Center taxonomy to make content easier to find.
 
 ## ILOG
 
-Delivered API references, tutorials and training for Java, .NET and C# enterprise products on UNIX and Windows.
+Delivered API references, tutorials, and training for Java, .NET, and C# enterprise products on UNIX and Windows.
