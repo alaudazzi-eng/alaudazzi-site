@@ -280,8 +280,8 @@ work=f'''<section class="page-intro wrap work-intro">
     <p>Technical documentation, information architecture, UX research, and developer education.</p>
   </div>
   <nav class="work-nav" aria-label="On this page">
-    <a href="#case-studies">Case studies</a>
-    <a href="#writing">Writing samples</a>
+    <a class="text-link" href="#case-studies">Case studies</a>
+    <a class="button" href="#writing">Writing samples</a>
   </nav>
 </section>
 <div class="wrap work-index" id="work-results">

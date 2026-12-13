@@ -128,11 +128,12 @@
 .about-body section p+p{margin-top:14px}
 
 /* Portfolio index. */
-.work-intro{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px 32px;padding-bottom:clamp(28px,4vw,52px)}
+.work-intro{padding-bottom:clamp(28px,4vw,52px)}
 .work-intro p{max-width:56ch;margin-top:16px;font-size:clamp(1rem,1.35vw,1.125rem)}
-.work-nav{display:flex;flex-wrap:wrap;gap:0 24px}
-.work-nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--wine);font-size:.875rem;font-weight:500}
-.work-nav a:hover{text-decoration-thickness:2px}
+.work-nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin-top:20px}
+.work-nav a{min-height:44px}
+.work-nav .text-link{font-weight:500;text-decoration:underline}
+.work-nav .text-link:hover{text-decoration-thickness:2px}
 .work-index{padding:0 0 clamp(48px,7vw,96px)}
 .work-group{border-top:1px solid var(--line);padding-top:clamp(24px,4vw,44px);scroll-margin-top:4px}
 .work-group:focus{outline:0}
@@ -156,7 +157,7 @@
 .writing-block ul{list-style:none;margin:0;padding:0}
 .writing-block li{border-top:1px solid #c3cabe}
 .writing-block a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;min-height:44px;padding:11px 0;line-height:1.4;text-decoration:none}
-.writing-link-title{min-width:0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#87937f}
+.writing-link-title{min-width:0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#66765f}
 .writing-block a:is(:hover,:focus-visible) .writing-link-title{color:var(--wine);text-decoration-color:var(--wine)}
 .writing-source{flex:none;max-width:13ch;color:var(--muted);font-size:.8125rem;text-align:right}
 .writing-note{margin-top:18px}
@@ -166,6 +167,10 @@
 }
 @media(max-width:640px){
   .case-grid,.writing-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:480px){
+  .writing-block a{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:4px;padding-block:9px}
+  .writing-source{max-width:none;text-align:left}
 }
 
 @media(max-width:767px){
