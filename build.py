@@ -109,7 +109,7 @@ def a_link(label,url,cls='text-link'):
 def masthead(active=''):
  links=''.join(
   f'<a href="{url}"'+(' aria-current="page"' if name==active else '')+f'>{name}</a>'
-  for name,url in [('About','/'),('My work','/work/'),('Contact','#contact')]
+  for name,url in [('About','/'),('My work','/work/'),('Work timeline','/timeline/')]
  )
  return f'''<a class="skip-link" href="#main">Skip to content</a><header class="site-header wrap"><a class="brand" href="/">Arianna Laudazzi</a><nav aria-label="Main navigation">{links}</nav></header>'''
 
@@ -137,7 +137,7 @@ def footer():
 
 def page(path,title,desc,body,active='',schema=None):
  url=ORIGIN+path
- scripts='<script src="/assets/timeline.js" defer></script>' if path=='/' else ''
+ scripts='<script src="/assets/timeline.js" defer></script>' if path=='/timeline/' else ''
  robots_tag='<meta name="robots" content="noindex, follow">' if path=='/404/' or PREVIEW else ''
  person={
   '@type':'Person',
@@ -187,12 +187,12 @@ def writing_block(label, samples):
  return f'<div class="writing-block"><h3>{e(label)}</h3><ul>{"".join(links)}</ul></div>'
 
 experience = [('Elastic',
-  'Mar 2019 – Jun 2026',
+  '2019–2026',
   'elastic.svg',
   ('Making Streams documentation task-focused', '/work/elastic-streams/')),
- ('Zürcher Kantonalbank', 'Dec 2018 – Feb 2019', 'zkb.svg', None),
+ ('Zürcher Kantonalbank', '2018–2019', 'zkb.svg', None),
  ('Google',
-  'Sep 2016 – Sep 2018',
+  '2016–2018',
   'google.svg',
   ('Testing GeoGA’s user journeys', '/work/google-usability/')),
  ('General Electric', '2015–2016', 'ge.png', None),
@@ -223,9 +223,9 @@ timeline_items=''.join(
  timeline_entry(company,dates,logo,timeline_copy[company],sample,expanded=index==0)
  for index,(company,dates,logo,sample) in enumerate(experience)
 )
-work_timeline=f'''<section class="wrap work-timeline" id="work-timeline" aria-labelledby="timeline-heading">
+work_timeline=f'''<section class="wrap work-timeline timeline-page" id="work-timeline" aria-labelledby="timeline-heading">
   <div class="timeline-header">
-    <h2 id="timeline-heading">Work timeline</h2>
+    <h1 id="timeline-heading">Work timeline</h1>
     <button class="timeline-expand" type="button" aria-controls="timeline-roles" hidden>Expand all</button>
   </div>
   <ol class="timeline-list" id="timeline-roles">{timeline_items}</ol>
@@ -251,8 +251,16 @@ page(
  '/',
  'Arianna Laudazzi | Principal Technical Writer & Content Engineer',
  'Arianna Laudazzi is a principal technical writer and content engineer focused on docs-as-code, AI-assisted documentation, and content discoverability.',
- about+work_timeline,
+ about,
  'About',
+ {'@type':'ProfilePage','mainEntity':{'@id':ORIGIN+'/#arianna'}},
+)
+page(
+ '/timeline/',
+ 'Work Timeline | Arianna Laudazzi',
+ 'Arianna Laudazzi’s work history in technical writing and content engineering, from ILOG and IBM to Google and Elastic.',
+ work_timeline,
+ 'Work timeline',
  {'@type':'ProfilePage','mainEntity':{'@id':ORIGIN+'/#arianna'}},
 )
 
@@ -327,7 +335,7 @@ def redirect_page(path, destination, label):
 redirect_page('/about/', '/', 'About Arianna Laudazzi')
 redirect_page('/writing/', '/work/#writing', 'Browse writing samples')
 (OUT/'_redirects').write_text('/about / 301\n/about/ / 301\n/about/index.html / 301\n/writing /work/#writing 301\n/writing/ /work/#writing 301\n/writing/index.html /work/#writing 301\n')
-paths=['/','/work/']+['/work/'+p['slug']+'/' for p in projects]
+paths=['/','/work/','/timeline/']+['/work/'+p['slug']+'/' for p in projects]
 last_modified={'/':'2026-12-13'}
 sitemap_entries=[]
 for path in paths:
