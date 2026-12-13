@@ -2,7 +2,7 @@
 
 ## Introduction
 
-I’m Arianna Laudazzi, principal technical writer and content engineer. I help teams make complex technology easier to understand and use.
+I’m a principal technical writer and content engineer. I help teams make complex technology easier to understand and use.
 
 ## How I work
 

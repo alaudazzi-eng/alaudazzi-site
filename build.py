@@ -206,7 +206,6 @@ experience = [('Elastic',
 
 def timeline_entry(company, dates, logo, description, sample, expanded=False):
  open_attribute=' open' if expanded else ''
- sample_link=f'<a class="timeline-sample" href="{e(sample[1],quote=True)}">{e(sample[0])}</a>' if sample else ''
  return f'''<li class="timeline-entry">
    <details{open_attribute}>
      <summary class="timeline-summary">
@@ -214,7 +213,7 @@ def timeline_entry(company, dates, logo, description, sample, expanded=False):
        <span class="timeline-dates">{e(dates)}</span>
        <span class="timeline-toggle" aria-hidden="true"></span>
      </summary>
-     <div class="timeline-detail"><p>{e(description)}</p>{sample_link}</div>
+     <div class="timeline-detail"><p>{e(description)}</p></div>
    </details>
  </li>'''
 
@@ -281,7 +280,6 @@ for topic,copy in writing_copy.items():
 work=f'''<section class="page-intro wrap work-intro">
   <div>
     <h1>My work</h1>
-    <p>Technical documentation, information architecture, UX research, and developer education.</p>
   </div>
   <nav class="work-nav" aria-label="On this page">
     <a class="text-link" href="#case-studies">Case studies</a>
