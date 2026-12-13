@@ -235,10 +235,6 @@ _,about_copy=read_copy('about.md')
 about=f'''<section class="page-intro wrap about-intro">
   <h1 class="visually-hidden">About Arianna Laudazzi</h1>
   {paragraphs(about_copy['Introduction'])}
-  <div class="about-actions">
-    <a class="button" href="/work/">Explore my work</a>
-    <a class="text-link" href="#work-timeline">Work timeline</a>
-  </div>
 </section>
 <div class="wrap about-layout">
   <div class="about-identity">
