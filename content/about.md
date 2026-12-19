@@ -2,12 +2,8 @@
 
 ## Introduction
 
-I’m a principal technical writer with more than 15 years of experience helping teams make complex technology easier to understand and use. Through ongoing professional development, I’m now moving into a more holistic role as a context engineer.
+My journey began in technical writing, where I developed a strong foundation in making complex information clear, structured, and accessible.
 
-## How I work
+Today, I am building on this expertise as I grow into a broader role as a Context Engineer.
 
-I believe great content is well-structured knowledge that works for both humans and machines.
-
-I use Git, GitHub, Markdown, AsciiDoc, MDX, YAML, JSON, and OpenAPI. I build and maintain scalable docs-as-code ecosystems. I bring Claude, Cursor, and GitHub Copilot into the workflow to automate quality checks, validation, and reviews.
-
-I’m exploring answer engine optimization (AEO) and generative engine optimization (GEO) to make products easier to discover and improve their rankings in AI-generated answers.
+I see this as a natural next step. The next generation of AI-powered knowledge systems needs people who understand how to structure content, establish meaning, maintain information quality, and make knowledge discoverable and usable by both humans and AI agents.

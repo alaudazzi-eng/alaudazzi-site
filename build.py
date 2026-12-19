@@ -231,19 +231,14 @@ work_timeline=f'''<section class="wrap work-timeline timeline-page" id="work-tim
 </section>'''
 
 _,about_copy=read_copy('about.md')
-about=f'''<section class="page-intro wrap about-intro">
-  <h1 class="visually-hidden">About Arianna Laudazzi</h1>
-  {paragraphs(about_copy['Introduction'])}
-</section>
-<div class="wrap about-layout">
+about=f'''<h1 class="visually-hidden">About Arianna Laudazzi</h1>
+<div class="wrap about-layout about-page">
   <div class="about-identity">
     <img class="about-portrait" src="/assets/arianna-portrait.png" alt="Illustrated portrait of Arianna Laudazzi" width="230" height="230" decoding="async">
     <dl class="profile-facts"><dt>Languages</dt><dd>Italian, English, French, German</dd></dl>
   </div>
   <div class="about-body">
-    <section aria-labelledby="how-i-work"><h2 id="how-i-work">How I work</h2>
-      {paragraphs(about_copy['How I work'])}
-    </section>
+    {paragraphs(about_copy['Introduction'])}
   </div>
 </div>'''
 page(
