@@ -115,6 +115,7 @@ def masthead(active=''):
 
 # Feather v4.29.2 icon paths. See dist/assets/FEATHER-LICENSE.txt.
 CONTACT_ICONS={
+ 'map-pin': '<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
  'mail': '<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>',
  'calendar': '<rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>',
  'linkedin': '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>',
@@ -235,6 +236,12 @@ about=f'''<h1 class="visually-hidden">About Arianna Laudazzi</h1>
 <div class="wrap about-layout about-page">
   <div class="about-identity">
     <img class="about-portrait" src="/assets/arianna-portrait.png" alt="Illustrated portrait of Arianna Laudazzi" width="230" height="230" decoding="async">
+    <ul class="about-contact">
+      <li>{contact_icon('map-pin')}<span>Switzerland</span></li>
+      <li>{contact_icon('mail')}<a href="mailto:alaudazzi@gmail.com">alaudazzi@gmail.com</a></li>
+      <li>{contact_icon('github')}<a href="{GITHUB_URL}" target="_blank" rel="noopener noreferrer">github.com/alaudazzi</a></li>
+      <li>{contact_icon('linkedin')}<a href="{LINKEDIN_URL}" target="_blank" rel="noopener noreferrer">linkedin.com/in/alaudazzi</a></li>
+    </ul>
     <dl class="profile-facts"><dt>Languages</dt><dd>Italian, English, French, German</dd></dl>
   </div>
   <div class="about-body">
