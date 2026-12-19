@@ -14,4 +14,4 @@ I use Git, GitHub, Markdown, AsciiDoc, MDX, YAML, JSON, and OpenAPI to build and
 
 I’ve worked as a manager, mentor, and individual contributor. I’m comfortable working autonomously or as part of a team. At Google, I was the first and only technical writer in the Zurich office.
 
-I have lived, studied and worked in Belgium, Germany, France, Italy and Switzerland, and I work in English, French, Italian and German. I can adapt my communication style to different cultures and build trust with colleagues I may never meet in person.
+I have lived, studied and worked in Belgium, Germany, France, Italy and Switzerland. I can adapt to different cultures and build relationships with people I may never meet in person.
