@@ -239,6 +239,8 @@ about=f'''<h1 class="visually-hidden">About Arianna Laudazzi</h1>
   </div>
   <div class="about-body">
     {paragraphs(about_copy['Introduction'])}
+    <h2 id="how-i-work">How I work</h2>
+    {paragraphs(about_copy['How I work'])}
   </div>
 </div>'''
 page(
