@@ -2,7 +2,7 @@
 
 ## Introduction
 
-I’m a principal technical writer and content engineer. I help teams make complex technology easier to understand and use.
+I’m a principal technical writer with more than 15 years of experience helping teams make complex technology easier to understand and use. Through ongoing professional development, I’m now moving into a more holistic role as a context engineer.
 
 ## How I work
 
